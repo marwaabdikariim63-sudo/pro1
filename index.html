@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#fffaf3] text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-sm">
+    <nav class="max-w-6xl mx-auto p-5 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-amber-900">☕ Coffee House</h1>
+
+      <div class="hidden md:flex gap-6">
+        <a href="#home" class="hover:text-amber-700">Home</a>
+        <a href="#about" class="hover:text-amber-700">About</a>
+        <a href="#menu" class="hover:text-amber-700">Menu</a>
+        <a href="#contact" class="hover:text-amber-700">Contact</a>
+      </div>
+
+      <button onclick="showMessage()"
+        class="bg-amber-900 text-white px-5 py-2 rounded-lg">
+        Order Now
+      </button>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home"
+    class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center">
+
+    <div>
+      <p class="text-amber-800 font-semibold mb-3">
+        WELCOME TO COFFEE HOUSE
+      </p>
+
+      <h2 class="text-5xl font-bold leading-tight mb-5">
+        Start Your Day With Fresh Coffee
+      </h2>
+
+      <p class="text-gray-600 mb-7">
+        Enjoy delicious coffee made with love.
+        Fresh coffee, beautiful moments, and great taste.
+      </p>
+
+      <a href="#menu"
+        class="bg-amber-900 text-white px-7 py-3 rounded-lg inline-block hover:bg-amber-800">
+        Explore Menu
+      </a>
+    </div>
+
+    <img
+      src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800"
+      class="rounded-2xl w-full h-80 object-cover"
+      alt="Coffee shop">
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-[#f3e8d8] py-16 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-amber-950 mb-5">
+        About Our Coffee
+      </h2>
+      <p class="text-gray-700 leading-8">
+        We believe every cup of coffee should be special.
+        Our coffee is freshly prepared with quality ingredients
+        to give you the best experience.
+      </p>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold text-center mb-10">
+      Our Popular Menu
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white rounded-xl shadow p-4">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"
+          class="w-full h-52 object-cover rounded-lg" alt="Espresso">
+        <h3 class="text-xl font-bold mt-4">Espresso</h3>
+        <p class="text-gray-500 mt-2">Strong and delicious coffee.</p>
+        <p class="text-amber-900 font-bold mt-3">$3.00</p>
+        <button onclick="orderCoffee('Espresso')"
+          class="w-full bg-amber-900 text-white py-2 rounded-lg mt-4">
+          Order
+        </button>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500"
+          class="w-full h-52 object-cover rounded-lg" alt="Cappuccino">
+        <h3 class="text-xl font-bold mt-4">Cappuccino</h3>
+        <p class="text-gray-500 mt-2">Smooth coffee with milk foam.</p>
+        <p class="text-amber-900 font-bold mt-3">$4.00</p>
+        <button onclick="orderCoffee('Cappuccino')"
+          class="w-full bg-amber-900 text-white py-2 rounded-lg mt-4">
+          Order
+        </button>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500"
+          class="w-full h-52 object-cover rounded-lg" alt="Latte">
+        <h3 class="text-xl font-bold mt-4">Latte</h3>
+        <p class="text-gray-500 mt-2">Rich coffee with creamy milk.</p>
+        <p class="text-amber-900 font-bold mt-3">$5.00</p>
+        <button onclick="orderCoffee('Latte')"
+          class="w-full bg-amber-900 text-white py-2 rounded-lg mt-4">
+          Order
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-[#f3e8d8] py-16 px-6">
+    <div class="max-w-xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+
+      <form onsubmit="sendMessage(event)" class="space-y-4">
+        <input id="name" type="text" placeholder="Your Name"
+          required class="w-full p-3 rounded-lg border">
+
+        <input id="email" type="email" placeholder="Your Email"
+          required class="w-full p-3 rounded-lg border">
+
+        <textarea id="message" placeholder="Your Message"
+          required class="w-full p-3 rounded-lg border h-28"></textarea>
+
+        <button type="submit"
+          class="w-full bg-amber-900 text-white py-3 rounded-lg">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-amber-950 text-white text-center p-6">
+    <p>© 2026 Coffee House. All Rights Reserved.</p>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
